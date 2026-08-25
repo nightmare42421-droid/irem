@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">İrem Kelepçe</string>
+    
+    <string-array name="teklif_tipleri">
+        <item>Satış Teklifi</item>
+        <item>Alım Teklifi</item>
+    </string-array>
+    
+    <string-array name="odeme_tipleri">
+        <item>Nakit</item>
+        <item>Banka Havalesi/EFT</item>
+        <item>Kredi Kartı</item>
+        <item>Çek</item>
+        <item>Senet</item>
+    </string-array>
+    
+    <string-array name="alacak_borc_tipleri">
+        <item>Alacak</item>
+        <item>Borç</item>
+    </string-array>
+</resources>

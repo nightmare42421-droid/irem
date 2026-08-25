@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ana Renkler -->
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="primary_light">#64B5F6</color>
+    <color name="blue_gradient_start">#2196F3</color>
+    <color name="blue_gradient_end">#00BCD4</color>
+    <color name="dark_blue_gradient_start">#3F51B5</color>
+    <color name="dark_blue_gradient_end">#303F9F</color>
+    <color name="teal_gradient_start">#009688</color>
+    <color name="teal_gradient_end">#4DB6AC</color>
+    <color name="accent">#FF6B35</color>
+    <color name="accent_light">#FF8C5A</color>
+
+    <!-- Arkaplan -->
+    <color name="bg_main">#F4F6FA</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_dark">#1A2744</color>
+
+    <!-- Metin -->
+    <color name="text_primary">#1A2744</color>
+    <color name="text_secondary">#6B7A99</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_hint">#B0BBCC</color>
+
+    <!-- Durum Renkleri -->
+    <color name="color_borc">#E53935</color>
+    <color name="color_alacak">#2E7D32</color>
+    <color name="color_sifir">#9E9E9E</color>
+    <color name="color_success">#43A047</color>
+    <color name="color_warning">#FB8C00</color>
+
+    <!-- Ayırıcı -->
+    <color name="divider">#E8ECF4</color>
+    <color name="card_stroke">#E0E6F0</color>
+</resources>

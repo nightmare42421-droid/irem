@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tvMatchTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Stok Eşleştirme"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvOcrName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Okunan Ad: ..."
+        android:textSize="14sp"
+        android:textColor="#555555"
+        android:layout_marginBottom="16dp" />
+
+    <AutoCompleteTextView
+        android:id="@+id/acMatchStok"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_input"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:hint="Mevcut Stoklarda Ara"
+        android:textSize="14sp"
+        android:layout_marginBottom="16dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/btnNewStock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#FF9800"
+            android:textColor="@color/text_white"
+            android:text="YENİ STOK AÇ"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btnMatchSave"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#2E7D32"
+            android:textColor="@color/text_white"
+            android:text="EŞLEŞTİR" />
+    </LinearLayout>
+</LinearLayout>

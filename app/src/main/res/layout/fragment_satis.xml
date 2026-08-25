@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_main">
+
+    <!-- Üst: Cari + Tarih -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="2dp"
+        app:cardBackgroundColor="@color/bg_card">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <AutoCompleteTextView
+                android:id="@+id/acCari"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_input"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:hint="Cari seçin..."
+                android:textSize="14sp"
+                android:completionThreshold="1"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvTarih"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_input"
+                    android:gravity="center_vertical"
+                    android:paddingStart="12dp"
+                    android:textSize="13sp"
+                    android:textColor="@color/text_primary"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/tvCariBakiye"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical|end"
+                    android:paddingEnd="4dp"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_secondary" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Ortası: Ürün Ekle -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="10dp"
+        android:layout_marginBottom="8dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="2dp"
+        app:cardBackgroundColor="@color/bg_card">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+
+                <AutoCompleteTextView
+                    android:id="@+id/acUrun"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_input"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:hint="Ürün seçin veya okutun..."
+                    android:textSize="14sp"
+                    android:completionThreshold="1"
+                    android:layout_marginEnd="8dp" />
+
+                <ImageButton
+                    android:id="@+id/btnScanUrun"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_btn_outline"
+                    android:src="@android:drawable/ic_menu_camera"
+                    xmlns:app="http://schemas.android.com/apk/res-auto"
+                    app:tint="@color/primary" />
+            </LinearLayout>
+
+            <!-- Hızlı Adet Seçenekleri -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp"
+                android:gravity="center_horizontal">
+                
+                <Button android:id="@+id/btnQty1" android:layout_width="0dp" android:layout_weight="1" android:layout_height="36dp" android:text="1" android:textSize="12sp" android:layout_marginEnd="4dp" style="@style/BtnOutline" />
+                <Button android:id="@+id/btnQty5" android:layout_width="0dp" android:layout_weight="1" android:layout_height="36dp" android:text="5" android:textSize="12sp" android:layout_marginEnd="4dp" style="@style/BtnOutline" />
+                <Button android:id="@+id/btnQty10" android:layout_width="0dp" android:layout_weight="1" android:layout_height="36dp" android:text="10" android:textSize="12sp" android:layout_marginEnd="4dp" style="@style/BtnOutline" />
+                <Button android:id="@+id/btnQty25" android:layout_width="0dp" android:layout_weight="1" android:layout_height="36dp" android:text="25" android:textSize="12sp" android:layout_marginEnd="4dp" style="@style/BtnOutline" />
+                <Button android:id="@+id/btnQty50" android:layout_width="0dp" android:layout_weight="1" android:layout_height="36dp" android:text="50" android:textSize="12sp" android:layout_marginEnd="4dp" style="@style/BtnOutline" />
+                <Button android:id="@+id/btnQty100" android:layout_width="0dp" android:layout_weight="1" android:layout_height="36dp" android:text="100" android:textSize="12sp" style="@style/BtnOutline" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+
+                <EditText
+                    android:id="@+id/etAdet"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_input"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:hint="Adet"
+                    android:inputType="number"
+                    android:textSize="13sp"
+                    android:layout_marginEnd="6dp" />
+
+                <EditText
+                    android:id="@+id/etFiyat"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_input"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:hint="Fiyat"
+                    android:inputType="numberDecimal"
+                    android:textSize="13sp"
+                    android:layout_marginEnd="6dp" />
+
+                <EditText
+                    android:id="@+id/etIskonto"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_input"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:hint="İsk.%"
+                    android:inputType="numberDecimal"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnSepeteEkle"
+                android:layout_width="match_parent"
+                android:layout_height="42dp"
+                android:text="+ Ekle"
+                android:textSize="13sp"
+                style="@style/BtnOutline" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Sepet Listesi -->
+    <ListView
+        android:id="@+id/lvSepet"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginHorizontal="10dp"
+        android:divider="@color/divider"
+        android:dividerHeight="1dp" />
+
+    <!-- Alt: Toplam + Kaydet -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="@color/bg_card">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- KDV + Genel İskonto Satırı -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+
+                <EditText
+                    android:id="@+id/etKdvOran"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_input"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:hint="KDV %"
+                    android:inputType="numberDecimal"
+                    android:textSize="12sp"
+                    android:layout_marginEnd="6dp" />
+
+                <EditText
+                    android:id="@+id/etGenelIskonto"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_input"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:hint="Genel İsk. TL"
+                    android:inputType="numberDecimal"
+                    android:textSize="12sp"
+                    android:layout_marginEnd="6dp" />
+
+                <EditText
+                    android:id="@+id/etTahsilat"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_input"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:hint="Tahsilat TL"
+                    android:inputType="numberDecimal"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- Özet -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="4dp">
+
+                <TextView android:id="@+id/tvAraToplam"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:textSize="12sp" android:textColor="@color/text_secondary" />
+
+                <TextView android:id="@+id/tvIskontoToplam"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:textSize="12sp" android:textColor="@color/color_borc"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <TextView android:id="@+id/tvKdvTutar"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="12sp" android:textColor="@color/text_secondary"
+                android:visibility="gone" android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/tvGenelToplam"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary"
+                android:gravity="end"
+                android:layout_marginBottom="10dp" />
+
+            <!-- Stok seçimi + Termal -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp">
+
+                <CheckBox
+                    android:id="@+id/cbMerkez"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Merkez Stok"
+                    android:textSize="13sp"
+                    android:textColor="@color/text_primary"
+                    android:checked="false" />
+
+                <CheckBox
+                    android:id="@+id/cbTermal"
+                    android:checked="true"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Termal Fiş"
+                    android:textSize="13sp"
+                    android:textColor="@color/text_primary" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnSatisKaydet"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Kaydet"
+                android:textSize="14sp"
+                style="@style/BtnPrimary" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

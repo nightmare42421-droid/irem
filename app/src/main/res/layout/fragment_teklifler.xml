@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_main">
+
+    <!-- Başlık -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="2dp"
+        app:cardBackgroundColor="@color/bg_card">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Teklifler"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Filtre Butonları -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnFiltreTumu"
+                    android:layout_width="0dp"
+                    android:layout_height="36dp"
+                    android:layout_weight="1"
+                    android:text="Tümü"
+                    android:textSize="11sp"
+                    android:padding="4dp"
+                    android:layout_marginEnd="4dp"
+                    style="@style/BtnPrimary" />
+
+                <Button
+                    android:id="@+id/btnFiltreBekleyen"
+                    android:layout_width="0dp"
+                    android:layout_height="36dp"
+                    android:layout_weight="1"
+                    android:text="Bekleyen"
+                    android:textSize="11sp"
+                    android:padding="4dp"
+                    android:layout_marginEnd="4dp"
+                    style="@style/BtnOutline" />
+
+                <Button
+                    android:id="@+id/btnFiltreOnaylanan"
+                    android:layout_width="0dp"
+                    android:layout_height="36dp"
+                    android:layout_weight="1"
+                    android:text="Onaylanan"
+                    android:textSize="11sp"
+                    android:padding="4dp"
+                    android:layout_marginEnd="4dp"
+                    style="@style/BtnOutline" />
+
+                <Button
+                    android:id="@+id/btnFiltreReddedilen"
+                    android:layout_width="0dp"
+                    android:layout_height="36dp"
+                    android:layout_weight="1"
+                    android:text="Reddedilen"
+                    android:textSize="11sp"
+                    android:padding="4dp"
+                    style="@style/BtnOutline" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Teklif Listesi -->
+    <ListView
+        android:id="@+id/lvTeklifler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginHorizontal="10dp"
+        android:divider="@color/divider"
+        android:dividerHeight="1dp" />
+
+    <!-- Yeni Teklif Butonu -->
+    <Button
+        android:id="@+id/btnYeniTeklif"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_margin="10dp"
+        android:text="+ YENİ TEKLİF"
+        android:textSize="14sp"
+        style="@style/BtnPrimary" />
+
+</LinearLayout>
